@@ -1,0 +1,17 @@
+# виртуальное окружение
+venv/
+.venv/
+env/
+
+# кеш Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# среда разработки
+.idea/
+.vscode/
+
+# результаты работы программы
+media_convert_map_*.csv
